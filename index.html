@@ -2440,8 +2440,10 @@
                                 <div class="col-lg-6">
                                     <div class="portfolio-popup-thumbnail">
                                         <div class="image">
-                                            <img class="w-100" src="assets/images/portfolio/smartbiz-cover.png"
-                                                alt="SmartBiz POS &amp; ERP">
+                                            <video id="smartbizDemoVideo" controls playsinline preload="auto" poster="assets/images/portfolio/smartbiz-cover.png" style="width: 100%; border-radius: 10px; display: block; background: #000;">
+                                                <source src="assets/smartbiz-demo.mp4" type="video/mp4">
+                                                Your browser does not support the video tag.
+                                            </video>
                                         </div>
                                     </div>
                                 </div>
@@ -2758,6 +2760,19 @@
     <script src="assets/js/main.js"></script>
     <script>
         $(document).ready(function () {
+            $('#modalSmartBiz').on('shown.bs.modal', function () {
+                var video = document.getElementById('smartbizDemoVideo');
+                if (video) {
+                    video.play().catch(function () {});
+                }
+            });
+            $('#modalSmartBiz').on('hidden.bs.modal', function () {
+                var video = document.getElementById('smartbizDemoVideo');
+                if (video) {
+                    video.pause();
+                    video.currentTime = 0;
+                }
+            });
             $('#modalVehicAlertDemo').on('shown.bs.modal', function () {
                 var video = document.getElementById('vehicalertDemoVideo');
                 if (video) {
