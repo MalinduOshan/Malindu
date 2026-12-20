@@ -2772,6 +2772,9 @@
                     video.pause();
                     video.currentTime = 0;
                 }
+                if (window.location.hash === '#modalSmartBiz') {
+                    history.replaceState(null, null, window.location.pathname + window.location.search);
+                }
             });
             $('#modalVehicAlertDemo').on('shown.bs.modal', function () {
                 var video = document.getElementById('vehicalertDemoVideo');
@@ -2793,6 +2796,10 @@
                 if (window.location.hash === '#modalVehicAlertDemo') {
                     setTimeout(function () {
                         $('#modalVehicAlertDemo').modal('show');
+                    }, 350);
+                } else if (window.location.hash === '#modalSmartBiz') {
+                    setTimeout(function () {
+                        $('#modalSmartBiz').modal('show');
                     }, 350);
                 }
             }
