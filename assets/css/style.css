@@ -36,8 +36,6 @@
 32. White Version
 ----------------------------*/
 /* Default  */
-@import url("../../../../css2.css");
-@import url("../../../../css2-1.css");
 :root {
   --color-primary: #ff014f;
   --color-secondary: #f4f5f6;
@@ -4017,7 +4015,7 @@ select {
   appearance: none;
   border: 1px solid var(--color-border);
   border-radius: 4px;
-  background: url(../images/icons/arrow-icon.png) 95% center no-repeat transparent;
+  background: transparent;
   padding-right: 32px; }
 
 input[type="text"],
@@ -7820,6 +7818,7 @@ xclip
 
 .cd-headline.clip .cd-words-wrapper {
   overflow: hidden;
+  max-width: 100%;
   vertical-align: middle; }
 
 .cd-headline.clip .cd-words-wrapper::after {
